@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  font-weight: 500;
+  background-color: #22223b;
+  color: #f2e9e4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #4a4e69 0%, #9a8c98 100%);
+  color: #f2e9e4;
+  font-size: 18px;
+}
